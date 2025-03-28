@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Space Mono', Arial, Helvetica, sans-serif;
+    color: blanchedalmond;
+    font-weight: bolder;
+    font-size: x-large;
+}
+
+h1{
+    text-decoration: underline 8px solid red;
+}
+
+h1:hover{
+    scale: 1.1;
+    text-shadow: 2px 2px 7px #000000;
+}
+
+body{
+    background-image: url(../cats.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+img.catRandom{
+    border: 5px solid #f9ad3b;
+    max-width: 600px;
+    max-height: 500px;
+    margin: 35px;
+
+}
+
+button{
+    padding: 5px;
+    color: blanchedalmond;
+    background-color: red;
+    font-weight: bolder;
+}
+
+button:hover{
+    scale: 1.2;
+    background-color: rgb(249, 117, 1);
+}
+
+img.catGif{
+    height: 350px;
+    width: 350px;
+}
+
+img.catGif2{
+    margin: none;
+}
+
+audio{
+    height: 10px;
+    width: 100px;
+}
+
+audio::-webkit-media-controls-panel{
+    background-color:#ff9900 !important;
+    }
+
+audio::-webkit-media-controls-panel:hover{
+    background-color:red !important;
+}
