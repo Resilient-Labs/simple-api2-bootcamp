@@ -1,0 +1,18 @@
+body {
+    background-color: royalblue; /* kanyes fave color*/
+    color: black; 
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center; /* Center the text horizontally */
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: darkblue; 
+    color: white;
+}
