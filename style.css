@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background: url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmh3bDA2bTNlb3l1bGthN21hOHp2Mmkydjg4eWFzemJxYjZoejNoaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EKpmZuydbsmRy/giphy.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    /* background-color: #396999; */
+    
+}
+
+
+.display{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+h2{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+h2, p {
+    color: #5e373d;
+    margin: 15px;
+}
+
+p{
+    font-size: 1.2rem;
+    margin-top: 25px;
+    width: 70%;
+    text-align: center;
+}
+
+button{
+    height: 40px;
+    width: 10%;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #7E4850;
+    background: #F7BB79;
+    border: none;
+    border-radius: 4px;
+    margin-left: 695px;
+}
+
