@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 0 10px;
+  }
+  
+  .container{
+    width: 370px;
+    padding: 30px;
+    border-radius: 7px;
+    background: #fff;
+  }
+    
+  form input{
+    height: 3rem;
+    font-size: 2rem;
+    padding-left: 15px;
+    border: 1px solid #000000;
+  }
+ 
+  .drop-list .select-box{
+    display: flex;
+    width: 115px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+  }
+
