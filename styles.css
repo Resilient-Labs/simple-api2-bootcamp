@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+    background-image: url(background.jpg);
+    background-size: 100%;
+    margin-top: 120px;
+}
+
+h1{
+    background-color: white;
+    box-shadow: inset;
+    color: black;
+}
+
+.photo{
+    width: 25%;
+    height: 25%;
+    margin-top: 50px;
+    border: white solid 10px;
+}
+
+.button{
+    background-color: white;
+    border: white;
+    color: black;
+}
