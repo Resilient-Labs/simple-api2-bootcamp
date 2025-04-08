@@ -1,0 +1,40 @@
+/* Box Model Hack */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color:black;
+}
+
+h1{
+display: flex;
+justify-content: center;
+margin: 20px;
+}
+
+img {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  width: 40%;
+  height: 50%;
+  border: 1px solid blue;
+  
+}
+
+span{
+  display:flex;
+  justify-content:center;
+  align-self: center;
+  width:500px;
+  height:90px;
+  border: 1px solid blue;
+}
+
