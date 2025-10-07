@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("holiday.avif");
+    font-size: 2em;
+}
+section{
+    padding: 5%;
+    color: white;
+}
+h1{
+    font-size: 3em;
+}
+input{
+    width: 30%;
+    height: 35px;
+    font-size: 0.5em;
+    background-color: yellow;
+    font-weight: bold;
+}
+input:hover{
+    cursor: pointer;
+}
+input:active{
+    background-color: rgb(243, 243, 34);
+}
+button{
+    width: 20%;
+    height: 40px;
+    font-size: 0.5em;
+    background-color: yellow;
+    font-weight: bold;
+}
+button:hover{
+    cursor: pointer;
+}
+button:active{
+    background-color: rgb(225, 225, 115);
+}
+@media screen and (max-width: 760px){
+    h1{
+      font-size: 2.5em;
+    }
+    input{
+        width: 35%;
+    }
+    button{
+        width: 25%;
+    }
+}
+@media screen and (max-width: 570px){
+    #holidays{
+        font-size: 1.2em;
+        color: black;
+    }
+    #both{
+        display: flex;
+        flex-direction: column;
+    }
+    input{
+        width: 60%;
+        margin-bottom: 3px;
+    }
+    button{
+        width: 60%;
+    }
+    h1{
+        font-size: 2.1em;
+        color: red;
+    }
+    body{
+        background-image: url("winterr.jpg");
+    }
+}
+    
