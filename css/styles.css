@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+}
+
+html{
+    background-image: url(https://t4.ftcdn.net/jpg/14/92/84/71/360_F_1492847175_hefpSJVlFxZfHDmskJ050Q1E37I0pb2C.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    color: rgb(53, 47, 47);
+    font-size: 2.5rem;
+    text-align: center;
+    background: rgba(250, 250, 250, 0.5);
+    width: 50%;
+    margin-left: 25%;
+}
+
+img{
+    /* width: 200px;
+    height: 200px; */
+}
+#data{
+    padding-top: 20px;
+    font-size: 2.0rem;
+    color: white;
+}
+
+#wines{
+    font-size: 1.5rem;
+}
