@@ -23,6 +23,8 @@ Get doggy
 
 press button, get doggie!
 
+https://justinjoshi.github.io/simple-api2-bootcamp/
+
 Tech used: HTML, CSS, JavaScript
 
 I used a simple fetch request to get doggy!
