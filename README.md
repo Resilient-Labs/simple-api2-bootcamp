@@ -1,6 +1,6 @@
 Holiday API
 
-The holiday ApI is built using html, css and javascript. A user selects a random data from the input and hit the search button to see which holiday is on that particalar day. This is a simple api project because there is only one api being fetched.
+The Holiday API project is built using HTML, CSS, and JavaScript. The user selects a date from the input and clicks the search button to see which holiday falls on that day. This is a simple API project as it fetches data from only one API.
 
 How It's Made:
 Tech used: HTML, CSS, and JavaScript
@@ -10,3 +10,5 @@ From the simple api project, I learned to how to use fetch function and how to t
 
 
 <img width="986" height="760" alt="holiday" src="https://github.com/user-attachments/assets/ec70c987-3137-47bb-9841-6aadce73d687" />
+
+Find the live project here https://innocent-r.github.io/simple-api2/
