@@ -1,22 +1,14 @@
-# 📊 Project: Simple API 2
+# Project: Names of movies in which Owen Wilson says "wow."
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/ba348d77-9c78-42e6-9a38-a0c5b8f79436" />
 
-### Goal: Display data returned from an api
+This project provides the client-side logic for a web application that interacts with the Owen Wilson "Wow" API. It allows users to input a specific movie title, which is used to construct a fetch request to the API's random endpoint. The code then processes the returned JSON data, dynamically updating the webpage's DOM elements to display a relevant movie poster, the character's name, the specific line spoken, the associated audio file for playback, and the sequence count of that "wow" within the film, effectively showcasing user-driven API consumption and dynamic content rendering.
 
-### How to submit your code for review:
+### Tech Stack
+- HTML
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+- CSS
+  
+- JavaScript
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+### Live Demo
+Click the link on the right under About to see the live demo.
