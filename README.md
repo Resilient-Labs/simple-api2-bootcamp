@@ -1,22 +1,17 @@
-# 📊 Project: Simple API 2
+# Simple API 2 Project
 
-### Goal: Display data returned from an api
+This project fetches a joke from a jokes API and display that joke on the UI!
 
-### How to submit your code for review:
+## How It's Made:
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+**Tech used:** HTML, CSS, and JavaScript
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+I used html for the markup, css for the styling, andI used Javascript for the logic of this project.
+
+## Lessons Learned:
+
+I learned how to run javascript code in HTML strings, and turn the output into a number via the eval function. 
+
+## Image of Project:
+
+![dadjokes image](dadjokesapiimg.png)
