@@ -14,9 +14,29 @@
   - (1 to 5 no 3) I feel good about my code
   - Anything specific on which you want feedback!
 
-Example:
-```
+
+
 I completed the challenge: 5
 I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+Get doggy
+
+press button, get doggie!
+
+https://justinjoshi.github.io/simple-api2-bootcamp/
+
+Tech used: HTML, CSS, JavaScript
+
+I used a simple fetch request to get doggy!
+
+Optimizations
+
+I would get more doggy
+
+...
+
+(actually, i would style it a little bit)
+
+Lessons Learned:
+
+I learned how to get doggy through doggie api. 
