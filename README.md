@@ -1,22 +1,14 @@
-# 📊 Project: Simple API 2
+Holiday API
 
-### Goal: Display data returned from an api
+The Holiday API project is built using HTML, CSS, and JavaScript. The user selects a date from the input and clicks the search button to see which holiday falls on that day. This is a simple API project as it fetches data from only one API.
 
-### How to submit your code for review:
+How It's Made:
+Tech used: HTML, CSS, and JavaScript
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Lessons Learned:
+From the simple api project, I learned to how to use fetch function and how to test my api using postman.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+<img width="986" height="760" alt="holiday" src="https://github.com/user-attachments/assets/ec70c987-3137-47bb-9841-6aadce73d687" />
+
+Find the live project here https://innocent-r.github.io/simple-api2/
