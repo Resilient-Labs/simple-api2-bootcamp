@@ -20,3 +20,4 @@ I completed the challenge: 5
 I feel good about my code: 4
 I'm not sure if my constructors are setup cleanly...
 ```
+<img width="820" height="499" alt="Screenshot 2025-10-07 at 2 27 47 PM" src="https://github.com/user-attachments/assets/fee77ce4-8c04-460f-9737-16dea3284439" />
